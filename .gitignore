@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.venv/
+venv/
+env/
+
+# Local audio assets are not committed because they may be large or copyrighted.
+*.mp3
+*.wav
+*.ogg
+
+# Keep project folders available for users who add their own audio files.
+!JukeBox/Music links/.gitkeep
+!JukeBox/add music demo/.gitkeep
